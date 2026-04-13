@@ -1,0 +1,19 @@
+medication,condition,Pills/Doses per day,Timing Complexity,Food restrictions,Side-effect Severity,Monitoring Needs
+Amlodipine,Hypertension,1,1,1,2,2
+Losartan,Hypertension,1,1,1,2,2
+Hydrochlorothiazide,Hypertension,1,1,1,3,2
+Sertraline,Depression,1,1,1,3,1
+Hydroxyzine,Depression,2,2,1,3,1
+Bupropion,Depression,1,1,1,3,1
+Acetaminophen,Post-Surgical Pain,4,4,2,2,1
+Ibuprofen,Post-Surgical Pain,3,3,2,3,1
+Oxycodone,Post-Surgical Pain,4,4,2,5,1
+Docusate,Post-Surgical Pain,1,1,1,1,1
+Ondansetron,Post-Surgical Pain,2,2,1,2,1
+Metformin,Type 2 Diabetes,2,2,2,3,3
+Semaglutide,Type 2 Diabetes,1,2,1,3,3
+Empagliflozin,Type 2 Diabetes,1,1,1,3,3
+Tiotropium,COPD,1,1,1,2,2
+Salmeterol,COPD,2,2,1,2,2
+Fluticasone,COPD,2,2,1,3,2
+Albuterol,COPD,3,3,1,3,2

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Hidden Shape of Pills</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+
+  <h1>The Hidden Shape of Pills</h1>
+  <p class="description">
+    Each medication’s regimen is translated into a <strong>burden profile</strong>:
+    pills and doses per day, timing rules, food restrictions, side-effect severity,
+    and monitoring needs.
+  </p>
+
+  <div class="layout">
+    <div class="card burden-panel">
+      <div class="panel-title">Dimensions of burden</div>
+      <ul>
+        <li><strong>Pills/Doses per day</strong> – how many times per day</li>
+        <li><strong>Timing Complexity (1–5)</strong> – strict timing rules</li>
+        <li><strong>Food Restrictions (1–3)</strong> – meal coordination</li>
+        <li><strong>Side-effect Severity (1–5)</strong> – adverse effects</li>
+        <li><strong>Monitoring Needs</strong> – recurring checkups</li>
+      </ul>
+
+      <div class="legend-code">medication_regimen_dataset.csv</div>
+    </div>
+
+    <div class="card">
+      <div class="controls">
+        <div class="condition-row">
+          <label>Conditions</label>
+          <div id="condition-chips" class="condition-chips"></div>
+        </div>
+
+        <div class="med-row">
+          <div class="med-label">Medications</div>
+
+          <div class="med-dropdown">
+            <button id="medications-toggle" class="med-dropdown-toggle" type="button">
+              Select medications
+              <span class="chevron">▼</span>
+            </button>
+
+            <div id="medication-checkboxes" class="med-dropdown-panel"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="chart-container">
+        <svg id="radar-chart"></svg>
+      </div>
+    </div>
+
+    <div class="card details-panel">
+      <div class="panel-title">Medication details</div>
+
+      <div class="info-panel" aria-live="polite">
+        <div id="info-body" class="info-body">
+          <div class="info-empty">
+            Select a medication to see details here. If multiple are selected, click one to focus.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="d3.js"></script>
+</body>
+</html>
